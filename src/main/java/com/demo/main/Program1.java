@@ -39,6 +39,9 @@ public class Program1 {
 		
 		Thread thread = new Thread(myThread2);
 		
+		myThread1.setPriority(3);
+		thread.setPriority(10);
+		
 		myThread1.start();
 		thread.start();
 	}
